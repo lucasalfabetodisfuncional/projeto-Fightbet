@@ -7,6 +7,7 @@ Aplicativo Flutter acadêmico para simular palpites esportivos em lutas de MMA. 
 ## Autor
 
 **Dyuhan Lucas de Oliveira Ferreira** — desenvolvedor e autor do projeto.
+**Rafael de Souza Oliveira** - designer do projeto
 
 ## Identidade visual
 
